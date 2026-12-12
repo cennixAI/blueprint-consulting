@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+.vercel/
+
+# Local project notes, reference studies and review captures
+/AGENTS.md
+/WORK.md
+/brief/
+/.taste-skill/
+/qa/shots/*
+!/qa/shots/.gitkeep
+/qa/study.mjs
+/qa/deep.mjs
